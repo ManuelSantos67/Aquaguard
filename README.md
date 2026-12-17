@@ -39,10 +39,20 @@ As condições do mar (página Praias) e o Tailwind CSS precisam de ligação à
 | `praias.php` | Condições do mar (API Open-Meteo); lista de vagas com pesquisa e filtros; formulário para publicar uma vaga |
 | `candidatura.php` | Dados de uma vaga e formulário de candidatura (abre a partir de "Candidatar-me") |
 | `contactos.php` | Formulário de contacto, guardado na base de dados |
+| `admin/` | Área reservada com login: ver candidaturas e mensagens; apagar candidaturas, mensagens, vagas e cursos |
+
+## Área reservada
+
+Ligação "Área reservada" no rodapé de todas as páginas, ou diretamente <http://localhost:8000/admin/entrar.php>.
+
+Dados de teste: **admin@aquaguard.pt** / **aquaguard2026**
+
+A palavra-passe não está guardada em texto: `admin/config.php` guarda só o hash (`password_hash`), verificado no login com `password_verify`. O login fica guardado numa sessão PHP (`session_start`).
 
 ## Estrutura
 
 ```
+admin/      área reservada: login (entrar.php, sair.php), painel (index.php), config.php e inc/
 inc/        cabeçalho, rodapé e ligação à base de dados (partilhados por todas as páginas)
 bd/         esquema.sql (tabelas), dados.sql (dados de exemplo), criar-bd.php, aquaguard.sqlite
 js/         menu.js, cursos.js, praias.js, condicoes.js

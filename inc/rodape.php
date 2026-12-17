@@ -21,6 +21,8 @@
       <div>
         <h2 class="font-bold mb-2">Contactos</h2>
         <a href="contactos.php" class="hover:underline">Fala connosco</a>
+        <!-- Link para a administração (pede login) -->
+        <a href="admin/entrar.php" class="block mt-2 text-blue-200 hover:underline">Área reservada</a>
       </div>
       <div>
         <h2 class="font-bold mb-2">Redes sociais</h2>
